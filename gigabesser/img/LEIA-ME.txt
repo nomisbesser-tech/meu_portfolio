@@ -1,0 +1,10 @@
+Copie para esta pasta as imagens do seu site GigaBesser.
+Os arquivos que as páginas usam são:
+
+Logótipo GigaBesser Tecnológico.png
+Banner Gamer Neon GigaBesser em Promoção.png
+terabyteshop_logo.jpeg
+logo_kabum.png
+
+Os nomes precisam ficar exatamente assim, com maiúsculas, acentos e espaços.
+Pode apagar este arquivo depois.

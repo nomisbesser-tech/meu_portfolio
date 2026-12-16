@@ -1,0 +1,9 @@
+Coloque aqui as imagens do portfólio:
+
+perfil.png              -> sua foto (quadrada)
+gigabesser.png          -> print da página inicial do GigaBesser
+gigabesser-jogos.png    -> print da página de jogos
+gigabesser-pc.png       -> print da página de PC Gamers
+
+Enquanto as imagens não existirem, o portfólio mostra uma capa laranja
+com o nome do projeto, e o cartão de perfil fica sem foto.
